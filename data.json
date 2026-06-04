@@ -1,0 +1,53 @@
+{
+  "settings": {
+    "name": "Vishal Agarwal",
+    "tagline": "Business Mentor & Consultant",
+    "heroBadge": "Vishal Agarwal · Global",
+    "heroTitle1": "Build the Business",
+    "heroTitle2": "You Were Born to Lead",
+    "heroSubtitle": "Practical mentorship and consultancy for founders ready to scale with clarity.",
+    "bio": "I'm Vishal Agarwal — entrepreneur, mentor, and consultant. I help ambitious founders turn scattered effort into focused, profitable growth.",
+    "heroImage": "assets/vishal-1.jpg",
+    "aboutImage": "assets/vishal-2.jpg",
+    "contactEmail": "vishalagarwalglobal@gmail.com",
+    "whatsapp": "",
+    "socialFacebookPage": "https://www.facebook.com/iamvishalagarwal",
+    "socialFacebookPersonal": "https://www.facebook.com/vishal.agarwal.9275",
+    "socialInstagram": "https://www.instagram.com/iamvishalagarwal",
+    "socialInstagramPersonal": "https://www.instagram.com/mvishal_agarwal",
+    "socialYoutube": "https://www.youtube.com/@iamvishalagarwal"
+  },
+  "achievements": [
+    {
+      "id": "mpyxggvd5bla4",
+      "visible": true,
+      "title": "Mentored 100+ founders",
+      "category": "Milestone",
+      "body": "Sample achievement. Edit or delete from the admin panel.",
+      "image": ""
+    }
+  ],
+  "goals": [
+    {
+      "id": "mpyxggvdmjmoq",
+      "visible": true,
+      "title": "2026 Goal — Mentor 500 founders",
+      "body": "Sample goal. Tick tasks to move the progress bar.",
+      "tasks": [
+        {
+          "title": "Launch website",
+          "done": true
+        },
+        {
+          "title": "Open enrollment",
+          "done": false
+        },
+        {
+          "title": "Publish 50 lessons",
+          "done": false
+        }
+      ]
+    }
+  ],
+  "videos": []
+}

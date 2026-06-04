@@ -1,0 +1,15 @@
+{
+  "name": "final-web-vishal",
+  "version": "1.0.0",
+  "description": "Vishal Agarwal personal + mentorship website (HTML/CSS/JS + Node/Express)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^4.21.2",
+    "multer": "^2.1.1"
+  }
+}
